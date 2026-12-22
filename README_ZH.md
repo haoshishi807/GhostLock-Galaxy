@@ -14,6 +14,7 @@
 | Samsung Galaxy Z Fold6（SM-F9560 / q6q） | `6.1.145-android14-11-3254009-abF9560ZCS4DZI1` |
 | Samsung Galaxy Z Fold6（SM-F9560 / q6q） | `6.1.145-android14-11-3254009-abF9560ZCS4DZH5` |
 | Samsung Galaxy Z Fold6（SM-F9560 / q6q） | `6.1.145-android14-11-3254009-abF9560ZCS4DZG3` |
+| Samsung Galaxy Z Fold6（SM-F956B / q6q） | `6.1.145-android14-11-33418572-abF956BXXS4DZE1` |
 
 启动时按 `uname -r` 精确匹配 offset 表，未匹配的内核会直接拒绝运行。
 

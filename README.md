@@ -15,6 +15,7 @@ and code path should not be assumed to be interchangeable with this project.
 | Samsung Galaxy Z Fold6 (SM-F9560 / q6q) | `6.1.145-android14-11-3254009-abF9560ZCS4DZI1` |
 | Samsung Galaxy Z Fold6 (SM-F9560 / q6q) | `6.1.145-android14-11-3254009-abF9560ZCS4DZH5` |
 | Samsung Galaxy Z Fold6 (SM-F9560 / q6q) | `6.1.145-android14-11-3254009-abF9560ZCS4DZG3` |
+| Samsung Galaxy Z Fold6 (SM-F956B / q6q) | `6.1.145-android14-11-33418572-abF956BXXS4DZE1` |
 
 At startup the kernel is matched against the offset table via `uname -r`; unsupported kernels are rejected immediately.
 
